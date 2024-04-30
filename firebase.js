@@ -18,7 +18,6 @@ import {
 
 import {
     getStorage,
-    // storage,
     ref,
     uploadBytesResumable,
     getDownloadURL,

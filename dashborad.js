@@ -55,7 +55,7 @@ window.addEventListener('load', async () => {
 
 async function createBlog() {
   let blogImage = document.getElementById('blogImage')
-  let imageUrl
+    let imageUrl;
   if (blogImage.files[0]) {
     imageUrl = await imageUpload(blogImage.files[0])
   } else {
